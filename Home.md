@@ -2,7 +2,7 @@
 Esse fork foi criado com o objetivo de corrigir, refatorar e implementar testes automatizados para o syntax checker
 
 ## Tecnologias utilizadas
-### implementacao
+### Implementacao
 - Typescript
 - Node.js
 - Jison (Bison para JS)
