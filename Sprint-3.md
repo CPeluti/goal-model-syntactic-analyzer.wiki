@@ -3,7 +3,7 @@
   - [x] Criar uma biblioteca para fazer o parser das strings dos erros.
   - [x] Criar Goal Models específicos para cada falha.
   - [ ] Melhorar os descritores dos erros.
-  - [ ] Validar gramática.
+  - [ ] Validar gramática do Jison com a gramática do MutRoSe.
   - [ ] Separar os testes de caracterização dos testes de integração.
 # O que foi descoberto
 Atualmente a implementação gera diferentes estruturas de erro de acordo com cada situação. Isso atrapalha consideravelmente fazer o parse dos erros para um objeto do Javascript.
